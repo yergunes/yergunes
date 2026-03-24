@@ -1,24 +1,13 @@
 # Hey, I'm Sedat
 
-Co-Founder & CTO at **[Bounce Watch](https://bouncewatch.com)** — a real-time company intelligence platform that tracks signals across thousands of companies and turns them into actionable insights.
+I build things that help people see what others miss.
 
-## What I'm building
+Right now that's **[Bounce Watch](https://bouncewatch.com)** — a platform that detects real-time company signals and turns them into decisions. Think of it as an early warning system for the business world.
 
-Bounce Watch helps sales teams, founders, and growth operators detect company movements before they become common knowledge. Hiring surges, partnerships, expansion signals, product launches — tracked and scored by AI in real time.
+Before this, I founded [Reactor Technology](https://reactll.com), built products at agencies, and shipped more projects than I can count. Somewhere along the way I stopped building for clients and started building for myself.
 
-**Some of the challenges I work on daily:**
-- Multi-model AI orchestration (no single LLM does it all)
-- Real-time signal detection across hundreds of data points
-- Scaling a complex SaaS platform with a tiny engineering team
-- Building intelligence layers that go beyond simple data enrichment
+I care about simple architecture, small teams, and shipping fast. Most of my work lives at the intersection of AI, data, and "how do we actually make this useful."
 
-## Previously
+Currently in Amsterdam, probably debugging something.
 
-Founded [Reactor Technology](https://reactll.com), built digital products at agencies, and ran my own dev studio before going all-in on product. That background shapes how I build — fast shipping, pragmatic architecture, zero tolerance for over-engineering.
-
-## Find me
-
-- [LinkedIn](https://linkedin.com/in/yergunes) — sharing the journey of building Bounce Watch
-- [Instagram](https://instagram.com/yergunes)
-- [Bounce Watch](https://bouncewatch.com) — the product
-- [Email](mailto:s.y.ergunes@gmail.com) — for everything else
+**[LinkedIn](https://linkedin.com/in/yergunes)** · **[Instagram](https://instagram.com/yergunes)** · **[Bounce Watch](https://bouncewatch.com)** · **[Email](mailto:s.y.ergunes@gmail.com)**
