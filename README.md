@@ -14,10 +14,11 @@ Bounce Watch helps sales teams, founders, and growth operators detect company mo
 
 ## Previously
 
-Built digital products at agencies and ran my own dev studio before going all-in on product. That background shapes how I build — fast shipping, pragmatic architecture, zero tolerance for over-engineering.
+Founded [Reactor Technology](https://reactll.com), built digital products at agencies, and ran my own dev studio before going all-in on product. That background shapes how I build — fast shipping, pragmatic architecture, zero tolerance for over-engineering.
 
 ## Find me
 
 - [LinkedIn](https://linkedin.com/in/yergunes) — sharing the journey of building Bounce Watch
+- [Instagram](https://instagram.com/yergunes)
 - [Bounce Watch](https://bouncewatch.com) — the product
 - [Email](mailto:s.y.ergunes@gmail.com) — for everything else
